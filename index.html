@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Quest – Levels</title>
+  <link rel="stylesheet" href="upgrade.css">
+</head>
+<body>
+  <!-- Background particles -->
+  <div id="particles"></div>
+
+  <div class="game-container" id="gameContainer">
+    <!-- Header -->
+    <div class="header">
+      <h1>Number Quest</h1>
+      <div class="best-score-box">
+        <span id="bestScore">Best Level: —</span>
+        <button id="resetBestBtn" title="Reset best score">↺</button>
+      </div>
+    </div>
+
+    <!-- Level & Lives -->
+    <div class="status-bar">
+      <div class="level-info">
+        Level <span id="levelDisplay">1</span>
+      </div>
+      <div class="lives-container">
+        <span class="lives-label">Lives</span>
+        <div class="battery" id="battery"></div>
+      </div>
+    </div>
+
+    <!-- Game Info -->
+    <p class="range-text">Guess a number between <span id="rangeText">1 and 50</span></p>
+
+    <!-- Input -->
+    <div class="input-section">
+      <input type="number" id="guessInput" placeholder="Your guess" min="1">
+      <button id="guessBtn">Guess</button>
+    </div>
+
+    <!-- Message -->
+    <p id="message" class="message">Make your first guess!</p>
+
+    <!-- Previous guesses -->
+    <div id="guessHistory" class="guess-history">
+      <h3>Previous guesses</h3>
+      <ul id="guessList"></ul>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-buttons">
+      <button id="nextLevelBtn" class="hidden primary">Next Level →</button>
+      <button id="newGameBtn" class="hidden">Play Again</button>
+    </div>
+  </div>
+
+  <!-- Confetti container -->
+  <div id="confetti"></div>
+
+  <script src="upgrade.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+services:
+  guessing-game:
+    build: .
+    container_name: guessing-game
+    ports:
+      - "8080:80"
+    volumes:
+      - game-data:/usr/share/nginx/html/data
+    networks:
+      - game-net
+
+volumes:
+  game-data:
+
+networks:
+  game-net:
