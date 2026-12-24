@@ -1,0 +1,79 @@
+# Day 19/90: My first shell scripting exercise
+
+**Date:** 2026-11-27
+
+## Problem
+Today's task was simple but practical. Write a shell script that:
+- Prints my name
+- Uses an `if` statement to determine whether I'm an adult or not
+- Executes successfully from the terminal
+
+## Solution
+1. Created a `.sh` file with `touch`
+2. Opened it with `nano` and wrote the instructions
+3. Saved the file
+4. Made it executable with `chmod +x`
+5. Ran it from the terminal
+
+The result: everything worked as expected.
+
+```bash
+touch hello.sh
+nano hello.sh
+chmod +x hello.sh
+./hello.sh
+```
+
+## Example of what this kind of script looks like
+This is an illustration of the task, with example values. My own script may differ.
+
+```bash
+#!/bin/bash
+
+name="Darlington"
+age=25   # example value
+
+echo "My name is $name"
+
+if [ "$age" -ge 18 ]; then
+  echo "I am an adult"
+else
+  echo "I am not an adult"
+fi
+```
+
+## Key concepts (in plain English)
+- **Shell script:** a text file of terminal commands that the shell runs in order, so I can automate tasks.
+- **`#!/bin/bash` (shebang):** the first line, telling Linux which program should run the script.
+- **Variables:** named values, like `name="Darlington"`. I read them back with a `$`, as in `$name`.
+- **`if` statement:** lets the script make a decision. `[ "$age" -ge 18 ]` means "age is greater than or equal to 18". The `then`, `else` and `fi` keywords open, split and close the block.
+- **`chmod +x`:** gives the file execute permission. Without it, Linux won't run the script directly. This connects to my file permissions lessons from Week 2.
+- **`./hello.sh`:** the `./` tells the shell to run the file in the current directory.
+
+## What went wrong, and how I handled it
+At some point, I kept executing commands without getting the expected results. Instead of making random changes, I went back to the learning resources, reviewed the instructions, and eventually found my way forward.
+
+**Common things to check when a script doesn't run** (general troubleshooting list, not necessarily what happened to me):
+- "Permission denied": the file isn't executable yet. Run `chmod +x`.
+- "command not found": run it as `./hello.sh`, not `hello.sh`.
+- Syntax errors: check the spaces inside `[ ]` and that every `if` has a matching `fi`.
+- Read the error message first, then change one thing at a time.
+
+## Lesson
+- Learning isn't always about knowing the next command.
+- Sometimes it's about knowing when to pause, revisit the basics and troubleshoot, instead of making random changes.
+- One script at a time.
+
+## Done today
+- [x] Wrote my first shell script: it prints my name and uses an `if` statement
+- [x] Created it with `touch`, edited it with `nano`, and made it executable with `chmod +x`
+- [x] Ran it successfully from the terminal
+- [x] Troubleshot a problem by going back to the learning resources
+- [x] Posted Day 19 on X and LinkedIn
+
+## How this connects to my Week 3 goal
+My practical task this week is a Bash script that checks whether a list of websites and ports is reachable and logs the results. Today's script is the first step. Next I need variables, loops and reading from a file.
+
+## Tomorrow (Day 20)
+- Saturday's class (12 PM)
+- Keep practising Bash: loops and reading a list from a file
